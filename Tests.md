@@ -1,4 +1,4 @@
-## Tests anzeigen
+# Tests anzeigen
 `/tests`  
 Zeigt eine Tabelle mit Informationen zu allen Tests (nach Datum sortiert) an.
 Fach | Datum | Testart
@@ -6,7 +6,7 @@ Fach | Datum | Testart
 
 > ![](https://cdn.discordapp.com/attachments/807219797267841044/930428805506539520/unknown.png)
 
-## Tests hinzufügen
+# Tests hinzufügen
 `/test add <fach> <testart> <tag> <monat>`  
 
 Optionen: 
@@ -17,7 +17,7 @@ Optionen:
 
 ⚠️ Pro Datum kann in jedem Fach nur **ein** Test existieren (mehrere Fächer an einem Tag möglich)
 
-## Tests entfernen
+# Tests entfernen
 `/test remove <fach> <tag> <monat>`
 
 Optionen: 
