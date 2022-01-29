@@ -1,10 +1,10 @@
-## Geburtstage anzeigen
+# Geburtstage anzeigen
 `/geburtstage`  
 Zeigt eine Tabelle mit allen Geburtstagen an.
 
 > ![](https://cdn.discordapp.com/attachments/807219797267841044/930431982322716742/unknown.png)
 
-## Geburtstag eintragen
+# Geburtstag eintragen
 `/geburtstag set <tag> <monat>`  
 Legt den eigenen Geburtstag auf ein bestimmtes Datum fest.
 
@@ -14,6 +14,6 @@ Optionen:
 
 ⚠️ Jeder kann (offensichtlich) nur einen Geburtstag haben, bei erneuter Anwendung wird er überschrieben.
 
-## Geburtstag löschen
+# Geburtstag löschen
 `/geburtstag delete`  
 Löscht den eigenen Geburtstag. Warum auch immer man das machen sollte.
