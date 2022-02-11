@@ -35,7 +35,7 @@ Einfache Ja/Nein Frage, ob die Vertretungsplan-Funktion verwendet werden soll.
 ## Stundenplan
 Der Stundenplan nimmt unterschiedliche Fächer als Eingabewerte, jedoch immer nur eins gleichzeitig und nur jedes **einmal pro Tag**. Somit gleicht er eher einer Fächerliste, als einem tatsächlichen Stundenplan.  
 Es werden nacheinander alle Fächer für einen Tag eingegeben, wenn dieser fertig ist, kann man ihn mit der `Eingabe` Taste speichern und zum nächsten springen.  
-Im wöchentlichen Wechsel vorkommende Fächer können (müssen) in einer Zeile angegeben werden. Hierbei ist es notwendig, sie mit einem '$'-Zeichen zu trennen.  
+Im wöchentlichen Wechsel vorkommende Fächer können (müssen) in einer Zeile angegeben werden. Hierbei ist es notwendig, sie mit einem '$'-Zeichen zu trennen. Das erste genannte Fach kommt in geraden KWs vor, das zweite in ungeraden.
 > ![](https://cdn.discordapp.com/attachments/807219797267841044/937038571632746518/unknown.png)
 
 ## Leistungserhebungen
