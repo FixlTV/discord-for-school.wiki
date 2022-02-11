@@ -34,7 +34,8 @@ Einfache Ja/Nein Frage, ob die Vertretungsplan-Funktion verwendet werden soll.
 
 ## Stundenplan
 Der Stundenplan nimmt unterschiedliche Fächer als Eingabewerte, jedoch immer nur eins gleichzeitig und nur jedes **einmal pro Tag**. Somit gleicht er eher einer Fächerliste, als einem tatsächlichen Stundenplan.  
-Es werden nacheinander alle Fächer für einen Tag eingegeben, wenn dieser fertig ist, kann man ihn mit der `Eingabe` Taste speichern und zum nächsten springen.
+Es werden nacheinander alle Fächer für einen Tag eingegeben, wenn dieser fertig ist, kann man ihn mit der `Eingabe` Taste speichern und zum nächsten springen.  
+Im wöchentlichen Wechsel vorkommende Fächer können (müssen) in einer Zeile angegeben werden. Hierbei ist es notwendig, sie mit einem '$'-Zeichen zu trennen.  
 > ![](https://cdn.discordapp.com/attachments/807219797267841044/937038571632746518/unknown.png)
 
 ## Leistungserhebungen
@@ -52,4 +53,7 @@ Für den Vertretungsplan verwendete Dateien können problemlos im `vertretungspl
 Es ist nicht ratsam, weitere Packages zu installieren, weil es ansonsten bei zukünftigen Update Funktionen zu Fehlern (Lokale Änderungen bei Git) kommen kann. 
 
 # Update
-Einfach `git pull` ins Terminal eingeben oder neu clonen. Danach ist es sinnvoll, den Bot manuell durch `node .` (o.ä.) zu starten, um einfach an die Console zu kommen. Sollten neue Dateien/Informationen benötigt werden, wird nach dem Update danach durch den Setup Assistant gefragt. Bis zur Eingabe der erforderlichen Informationen startet der Bot nicht.
+Einfach `git pull` ins Terminal eingeben oder neu clonen. Danach ist es sinnvoll, den Bot manuell durch `node .` (o.ä.) zu starten, um einfach an die Console zu kommen. Sollten neue Dateien/Informationen benötigt werden, wird nach dem Update danach durch den Setup Assistant gefragt. Bis zur Eingabe der erforderlichen Informationen startet der Bot nicht.  
+> Aber es gibt doch eine Update Funktion in den Einstellungen, warum soll ich das dann über die Console machen?
+
+An sich keine schlechte Frage, aber der Setup Assistant nimmt Eingaben nur über die Console, nicht über Discord. Wenn man also ein Update über die Einstellungen durchführt und dabei neue Optionen verfügbar (benötigt) werden, startet der Bot nicht neu sondern wartet brav auf eine Eingabe. Um dadurch entstehende Verwirrung zu vermeiden, einfach lieber übers Terminal pullen. Außerdem trau ich meinen Git und child process Fähigkeiten nicht so unbedingt, deshalb kann des manchmal auch einfach nicht funktionieren :)
