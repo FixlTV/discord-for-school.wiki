@@ -33,3 +33,6 @@ Zeigt alle Hausaufgaben, deren ID, Fach und Beschreibung an. Zusätzliche Inform
 > Hier gibt es kein Bild. Dieses Feld hängt von der Gestaltung des Nutzers ab. [[Mehr Informationen|Informationen-für-Developer#vertretungsplan-1]]
 
 Zeigt Vertretungen an. _Wird **nicht** bei der Verwendung des `/info` Commands angezeigt._
+
+# Hauptmenü
+soon™️
