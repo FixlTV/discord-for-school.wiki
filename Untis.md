@@ -1,5 +1,5 @@
 # discord-for-school/untis
-Untis Port vom Bot. Coming soon™️
+**Wichtige Information**: Ich habe aktuell weder die Zeit, noch die Lust, mich am Untis System rumzuspielen. Ob irgendwann wieder irgendwas kommt, ist aktuell noch offen. Falls irgendwer weiter machen will, einfach paar PRs machen :)
 ## Informationen für Developer
 ### Setup
 Das Setup ist größtenteils vergleichbar mit dem [normalen](https://github.com/FixlTV/discord-for-school/wiki/Informationen-f%C3%BCr-Developer#setup), bei der Config kommen allerdings noch die Login Daten hinzu. Hierfür werden Schule, Server, Nutzername und Passwort benötigt:
